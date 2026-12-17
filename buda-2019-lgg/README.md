@@ -43,3 +43,7 @@ python run_project.py evaluate --images ./kaggle_3m --out ./outputs/course_repea
 The split generator recreates the archived patient assignments from the original folder names. Training and evaluation must point to the same output directory. The evaluation creates per-patient results and overlays locally; do not add them to the repository.
 
 The upstream code is distributed under the [MIT license](LICENSE). Cite the paper and dataset when using either.
+
+## Contributors
+
+- [KimiyaCeballos](https://github.com/KimiyaCeballos) contributed to this Buda 2019 replication.
